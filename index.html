@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ihab: I have a budget</title>
+    <meta name="description" content="A budget that says what's safe to spend before payday." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#1d4a35" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/index-B0Z7f5TK.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-Dezn_h7o.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-t2RhZ2Ky.css">
+  </head>
+  <body>
+    <header class="hero">
+      <nav>
+        <b>ihab</b>
+        <a class="button" href="./app.html">Try the demo</a>
+      </nav>
+      <div class="stage">
+        <div class="say">
+          <h1>I have a&nbsp;budget.</h1>
+          <p>ihab reads your bank accounts and tells you how much you can spend before payday.</p>
+          <p><a class="button big" href="./app.html">Try the demo</a></p>
+          <p class="small">Say it “I-hab.” It stands for “i have a budget.”</p>
+        </div>
+        <svg class="sprout" viewBox="36 76 440 376" aria-hidden="true">
+          <path class="stem" pathLength="1" d="M256 434V260" />
+          <g transform="translate(256 268) scale(1.36)">
+            <path class="leaf" pathLength="1" d="M0 0C-6 -86 -70 -132 -150 -128C-150 -44 -92 8 0 0z" />
+            <path class="leaf" pathLength="1" d="M0 0C6 -86 70 -132 150 -128C150 -44 92 8 0 0z" />
+            <path class="vein" pathLength="1" d="M-14 -12L-94 -80" />
+            <path class="vein" pathLength="1" d="M14 -12L94 -80" />
+          </g>
+        </svg>
+        <div class="phone rise"><img src="./pictures/spendable.webp" width="780" height="1600" alt="The Spendable page: under by $252.24, with a chart of spending since payday" /></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="try" id="try">
+        <div>
+          <h2>Go on, buy something.</h2>
+          <p>Bills, cards and savings are already taken out, so this is really what's left. Every purchase moves it.</p>
+          <div class="shops" id="shops"></div>
+          <button class="plain" id="back" type="button" hidden>Take it all back</button>
+        </div>
+        <div class="left" id="left" data-left="836.95" data-days="9">
+          <p>Left to spend</p>
+          <strong id="amount">$836.95</strong>
+          <div class="bar"><i id="bar"></i></div>
+          <p id="daily">9 days until payday</p>
+          <ul id="bought" aria-live="polite"></ul>
+        </div>
+      </section>
+
+      <section class="pnl">
+        <div class="phone" id="steps-phone">
+          <img class="on" src="./pictures/pnl-1.webp" width="780" height="1600" loading="lazy" alt="Profit and loss, month by month" />
+          <img src="./pictures/pnl-2.webp" width="780" height="1600" loading="lazy" alt="Wants opened to show food, then coffee" />
+          <img src="./pictures/pnl-3.webp" width="780" height="1600" loading="lazy" alt="Every coffee bought in December" />
+        </div>
+        <div>
+          <h2>Any number, all the way down to the coffee.</h2>
+          <div class="steps" id="steps">
+            <button type="button" aria-pressed="true"><b>The whole year</b>What came in and what went out, every month side by side.</button>
+            <button type="button" aria-pressed="false"><b>Open a line</b>Spending is sorted by how much choice there is: fixed, needs, wants.</button>
+            <button type="button" aria-pressed="false"><b>Tap the number</b>See every purchase that adds up to it.</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="worth">
+        <h2>Watch it grow.</h2>
+        <p>Cash, investments, retirement and the house, less everything owed, on one page.</p>
+        <div class="screen"><img src="./pictures/net-worth.webp" width="2560" height="1600" loading="lazy" alt="Net worth over 12 months, and the balance sheet under it" /></div>
+      </section>
+
+      <section class="wait">
+        <div>
+          <h2>Want it? Wait for it.</h2>
+          <p>Things go on a wish list first. The more it costs, the longer the wait. When the wait is over, it still has to fit the budget.</p>
+          <dl class="waits" id="waits">
+            <dt>$50</dt><dd style="--n: 1">1 day</dd>
+            <dt>$100</dt><dd style="--n: 2">2 days</dd>
+            <dt>$250</dt><dd style="--n: 7">7 days</dd>
+            <dt>$500</dt><dd style="--n: 30">30 days</dd>
+          </dl>
+        </div>
+        <div class="phone"><img src="./pictures/wishes.webp" width="780" height="1600" loading="lazy" alt="The wish list: some things ready to buy, others still waiting" /></div>
+      </section>
+
+      <section class="wins">
+        <h2>Not buying things deserves a picture.</h2>
+        <p>Hit a good streak and ihab draws one to send to friends. It never shows an amount.</p>
+        <div class="strip" tabindex="0" role="group" aria-label="Pictures of wins">
+          <div class="belt">
+            <img src="./pictures/win-1.webp" width="540" height="540" loading="lazy" alt="Almost there: 75% of my savings goal" />
+            <img src="./pictures/win-2.webp" width="540" height="540" loading="lazy" alt="34 days of waiting and I still haven't bought it" />
+            <img src="./pictures/win-3.webp" width="540" height="540" loading="lazy" alt="5 days in a row of sticking to my spending limit" />
+            <img src="./pictures/win-4.webp" width="540" height="540" loading="lazy" alt="3 things I wanted and decided not to buy" />
+            <img src="./pictures/win-5.webp" width="540" height="540" loading="lazy" alt="Made it to payday with money left" />
+            <img src="./pictures/win-6.webp" width="540" height="540" loading="lazy" alt="A whole day of buying nothing" />
+            <img src="./pictures/win-7.webp" width="540" height="540" loading="lazy" alt="6 paydays in a row of moving money to savings" />
+            <img src="./pictures/win-8.webp" width="540" height="540" loading="lazy" alt="I broke up with a subscription" />
+          </div>
+        </div>
+      </section>
+
+      <section class="more">
+        <h2>It does the boring parts too.</h2>
+        <div class="three">
+          <figure>
+            <div class="phone"><img src="./pictures/add.webp" width="780" height="1600" loading="lazy" alt="Quick add, with a coffee typed in" /></div>
+            <figcaption><b>Add it at the register</b>Pick the shop and type the price. It pairs up with the bank's charge when that arrives.</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><img src="./pictures/bills.webp" width="780" height="1600" loading="lazy" alt="Bills and subscriptions, with a free trial to cancel" /></div>
+            <figcaption><b>No surprise renewals</b>Every bill with its next date, and when to cancel a free trial.</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><img src="./pictures/orders.webp" width="780" height="1600" loading="lazy" alt="An online order split into batteries, a dog toy and dish soap" /></div>
+            <figcaption><b>What was in the box</b>One online order becomes batteries, a dog toy and dish soap, each in its own category.</figcaption>
+          </figure>
+        </div>
+        <p class="books">Underneath is real double-entry bookkeeping. Every dollar comes from somewhere and goes somewhere, and it all has to match the bank.</p>
+      </section>
+    </main>
+
+    <footer>
+      <h2>Have a look around.</h2>
+      <p>It's the whole app, with a made-up person's money. Change anything you like. Reloading puts it back.</p>
+      <p><a class="button big" href="./app.html">Try the demo</a></p>
+      <p class="small">It asks for a password. Whoever sent you here has it.</p>
+      <p class="small">ihab was built for one person's own use, so there's nothing to sign up for. The people, banks, shops and amounts on this page are all invented.</p>
+    </footer>
+  </body>
+</html>
