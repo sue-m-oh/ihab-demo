@@ -2,29 +2,29 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>ihab: I have a budget</title>
-    <meta name="description" content="A budget that says what's safe to spend before payday." />
+    <title>ihab, a budgeting app</title>
+    <meta name="description" content="What ihab does, with pictures and a demo to click through." />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="robots" content="noindex" />
     <meta name="theme-color" content="#1d4a35" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-B0Z7f5TK.js"></script>
+    <script type="module" crossorigin src="./assets/index-Dqix0j9W.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-Dezn_h7o.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-t2RhZ2Ky.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-C2g8KJFt.css">
   </head>
   <body>
     <header class="hero">
       <nav>
         <b>ihab</b>
-        <a class="button" href="./app.html">Try the demo</a>
+        <a href="./app.html">Open the demo</a>
       </nav>
       <div class="stage">
         <div class="say">
-          <h1>I have a&nbsp;budget.</h1>
-          <p>ihab reads your bank accounts and tells you how much you can spend before payday.</p>
-          <p><a class="button big" href="./app.html">Try the demo</a></p>
-          <p class="small">Say it “I-hab.” It stands for “i have a budget.”</p>
+          <h1>A budgeting app</h1>
+          <p>ihab connects to bank feeds, sorts the transactions into categories, and works out how much is available until the next payday.</p>
+          <p><a class="button big" href="./app.html">Open the demo</a></p>
+          <p class="small">The name is short for “i have a budget” and is said “I-hab.” The people, banks, shops and amounts here are all made up.</p>
         </div>
         <svg class="sprout" viewBox="36 76 440 376" aria-hidden="true">
           <path class="stem" pathLength="1" d="M256 434V260" />
@@ -42,18 +42,23 @@
     <main>
       <section class="try" id="try">
         <div>
-          <h2>Go on, buy something.</h2>
-          <p>Bills, cards and savings are already taken out, so this is really what's left. Every purchase moves it.</p>
+          <h2>Available until payday</h2>
+          <p>The main page shows one number: cash, less the card balances, bills and savings due before payday. Tap a purchase to see how the number changes.</p>
           <div class="shops" id="shops"></div>
-          <button class="plain" id="back" type="button" hidden>Take it all back</button>
+          <button class="plain" id="back" type="button" hidden>Undo all</button>
         </div>
         <div class="left" id="left" data-left="836.95" data-days="9">
-          <p>Left to spend</p>
+          <p>Available until payday</p>
           <strong id="amount">$836.95</strong>
           <div class="bar"><i id="bar"></i></div>
           <p id="daily">9 days until payday</p>
           <ul id="bought" aria-live="polite"></ul>
         </div>
+      </section>
+
+      <section class="feeds">
+        <h2>Connected to bank feeds</h2>
+        <p>Checking, savings, cards and investment accounts each have a feed from the bank. New transactions and balances come in by themselves twice a day. For an account without a feed, a statement can be uploaded instead.</p>
       </section>
 
       <section class="pnl">
@@ -63,25 +68,25 @@
           <img src="./pictures/pnl-3.webp" width="780" height="1600" loading="lazy" alt="Every coffee bought in December" />
         </div>
         <div>
-          <h2>Any number, all the way down to the coffee.</h2>
+          <h2>Income and spending</h2>
           <div class="steps" id="steps">
-            <button type="button" aria-pressed="true"><b>The whole year</b>What came in and what went out, every month side by side.</button>
-            <button type="button" aria-pressed="false"><b>Open a line</b>Spending is sorted by how much choice there is: fixed, needs, wants.</button>
-            <button type="button" aria-pressed="false"><b>Tap the number</b>See every purchase that adds up to it.</button>
+            <button type="button" aria-pressed="true"><b>The whole year</b>Money in and money out, month by month.</button>
+            <button type="button" aria-pressed="false"><b>Inside a group</b>Spending is grouped as fixed, needs, wants and other. Each group opens to its categories.</button>
+            <button type="button" aria-pressed="false"><b>Behind a number</b>Tapping a number lists the transactions that add up to it.</button>
           </div>
         </div>
       </section>
 
       <section class="worth">
-        <h2>Watch it grow.</h2>
-        <p>Cash, investments, retirement and the house, less everything owed, on one page.</p>
+        <h2>Net worth</h2>
+        <p>Cash, investments, retirement and the house, less what's owed, over the last 12 months. Retirement accounts can be included or left out, and so can market growth, which shows how much came from saving and how much from the market.</p>
         <div class="screen"><img src="./pictures/net-worth.webp" width="2560" height="1600" loading="lazy" alt="Net worth over 12 months, and the balance sheet under it" /></div>
       </section>
 
       <section class="wait">
         <div>
-          <h2>Want it? Wait for it.</h2>
-          <p>Things go on a wish list first. The more it costs, the longer the wait. When the wait is over, it still has to fit the budget.</p>
+          <h2>Wish list</h2>
+          <p>Bigger purchases wait here first, and the wait depends on the price. After that, the item is marked ready once there's enough available.</p>
           <dl class="waits" id="waits">
             <dt>$50</dt><dd style="--n: 1">1 day</dd>
             <dt>$100</dt><dd style="--n: 2">2 days</dd>
@@ -93,8 +98,8 @@
       </section>
 
       <section class="wins">
-        <h2>Not buying things deserves a picture.</h2>
-        <p>Hit a good streak and ihab draws one to send to friends. It never shows an amount.</p>
+        <h2>Pictures for milestones</h2>
+        <p>The app draws one when a goal or a streak is reached. They can be shared, so they never show amounts.</p>
         <div class="strip" tabindex="0" role="group" aria-label="Pictures of wins">
           <div class="belt">
             <img src="./pictures/win-1.webp" width="540" height="540" loading="lazy" alt="Almost there: 75% of my savings goal" />
@@ -110,31 +115,86 @@
       </section>
 
       <section class="more">
-        <h2>It does the boring parts too.</h2>
+        <h2>Other pages</h2>
         <div class="three">
           <figure>
             <div class="phone"><img src="./pictures/add.webp" width="780" height="1600" loading="lazy" alt="Quick add, with a coffee typed in" /></div>
-            <figcaption><b>Add it at the register</b>Pick the shop and type the price. It pairs up with the bank's charge when that arrives.</figcaption>
+            <figcaption><b>Quick add</b>For typing in a purchase right away. It's matched to the bank's charge when that arrives.</figcaption>
           </figure>
           <figure>
             <div class="phone"><img src="./pictures/bills.webp" width="780" height="1600" loading="lazy" alt="Bills and subscriptions, with a free trial to cancel" /></div>
-            <figcaption><b>No surprise renewals</b>Every bill with its next date, and when to cancel a free trial.</figcaption>
+            <figcaption><b>Bills and subscriptions</b>Each bill with its next date, and when a free trial has to be canceled.</figcaption>
           </figure>
           <figure>
             <div class="phone"><img src="./pictures/orders.webp" width="780" height="1600" loading="lazy" alt="An online order split into batteries, a dog toy and dish soap" /></div>
-            <figcaption><b>What was in the box</b>One online order becomes batteries, a dog toy and dish soap, each in its own category.</figcaption>
+            <figcaption><b>Orders</b>An online order is split into its items, so each one gets its own category.</figcaption>
           </figure>
         </div>
-        <p class="books">Underneath is real double-entry bookkeeping. Every dollar comes from somewhere and goes somewhere, and it all has to match the bank.</p>
+      </section>
+
+      <section class="books">
+        <h2>The bookkeeping</h2>
+        <p>Behind the pages is a double-entry ledger, the method accountants use. Costs count in the month they belong to, even when the money moves in a different one.</p>
+        <div class="entries">
+          <article>
+            <h3>Prepaid costs</h3>
+            <p>Six months of car insurance is paid at once. The balance sheet holds it as prepaid, and one month of it becomes an expense each month.</p>
+            <table>
+              <caption>July 31</caption>
+              <tr><td>Insurance</td><td>$122</td><td></td></tr>
+              <tr><td>Prepaid expenses</td><td></td><td>$122</td></tr>
+            </table>
+          </article>
+          <article>
+            <h3>Costs booked ahead</h3>
+            <p>Some costs are known before the bill comes, like taxes still owed for the year. They're booked when they're owed, and count as a debt until paid.</p>
+            <table>
+              <caption>December 25</caption>
+              <tr><td>Federal income tax</td><td>$412</td><td></td></tr>
+              <tr><td>Taxes payable</td><td></td><td>$412</td></tr>
+            </table>
+          </article>
+          <article>
+            <h3>Reversing entries</h3>
+            <p>An estimate is reversed once the month is over. When the real bill arrives, it isn't counted twice.</p>
+            <table>
+              <caption>November 30, estimate</caption>
+              <tr><td>Electricity</td><td>$70</td><td></td></tr>
+              <tr><td>Bills to come</td><td></td><td>$70</td></tr>
+            </table>
+            <table>
+              <caption>December 1, reversal</caption>
+              <tr><td>Bills to come</td><td>$70</td><td></td></tr>
+              <tr><td>Electricity</td><td></td><td>$70</td></tr>
+            </table>
+          </article>
+          <article>
+            <h3>Pay stubs</h3>
+            <p>A paycheck is booked at its full amount, then split into taxes, insurance, retirement and what reached the bank.</p>
+            <table>
+              <caption>December 25</caption>
+              <tr><td>Checking 1234</td><td>$2,514.75</td><td></td></tr><tr><td>Federal Income Tax</td><td>$374.50</td><td></td></tr><tr><td>401(k) 1357</td><td>$346.50</td><td></td></tr><tr><td>Social Security</td><td>$225.87</td><td></td></tr><tr><td>State Income Tax</td><td>$128.56</td><td></td></tr><tr><td>Health Insurance</td><td>$95.00</td><td></td></tr><tr><td>Medicare</td><td>$52.82</td><td></td></tr><tr><td>Wages</td><td></td><td>$3,738.00</td></tr>
+            </table>
+          </article>
+          <article>
+            <h3>Reconciliation</h3>
+            <p>Each account is checked against the bank's own balance. When the two don't match, the app looks for transactions that could explain the difference. A matched statement locks everything before it.</p>
+            <table class="match">
+              <caption>Checking 1234</caption>
+              <tr><td>In the ledger</td><td>$4,127.05</td></tr>
+              <tr><td>At the bank</td><td>$4,127.05</td></tr>
+              <tr><td>Difference</td><td>$0.00</td></tr>
+            </table>
+          </article>
+        </div>
       </section>
     </main>
 
     <footer>
-      <h2>Have a look around.</h2>
-      <p>It's the whole app, with a made-up person's money. Change anything you like. Reloading puts it back.</p>
-      <p><a class="button big" href="./app.html">Try the demo</a></p>
-      <p class="small">It asks for a password. Whoever sent you here has it.</p>
-      <p class="small">ihab was built for one person's own use, so there's nothing to sign up for. The people, banks, shops and amounts on this page are all invented.</p>
+      <h2>The demo</h2>
+      <p>This is the full app with made-up data. Anything can be changed, and reloading the page resets it.</p>
+      <p><a class="button big" href="./app.html">Open the demo</a></p>
+      <p class="small">It asks for a password, which comes with the link. ihab is a personal project, not a product, so there's nothing to sign up for.</p>
     </footer>
   </body>
 </html>
